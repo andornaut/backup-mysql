@@ -45,5 +45,5 @@ backupmysql host [backup_file]
 
 ## Development
 
-Run `make check` with Docker to check shell scripts and Markdown.
+Run `make check` with Docker to check shell scripts, Markdown and Prettier formatting.
 No test suite or build check is declared.
